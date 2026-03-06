@@ -1,7 +1,7 @@
 function createToaster(config) {
 
     let parent = document.createElement('div');
-    parent.className = ` parent flex fixed flex-col gap-2 pointer-events-none 
+    parent.className = ` parent flex fixed flex-col gap-2 items-end pointer-events-none 
         ${config.positionX === 'right' ? 'right-5' : 'left-5'} 
         ${config.positionY === 'top' ? 'top-5' : 'bottom-5'}`;
 
